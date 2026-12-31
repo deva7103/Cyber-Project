@@ -460,14 +460,6 @@ lo:    inet addr: 127.0.0.1   Mask: 255.0.0.0
 
 ---
 
-## 📚 References
-
-- [OWASP Foundation](https://owasp.org)
-- [Shodan Documentation](https://help.shodan.io)
-- [DNSDumpster](https://dnsdumpster.com)
-- [Metasploitable2 Overview — Rapid7](https://docs.rapid7.com/metasploit/metasploitable-2/)
-- [Nmap Reference Guide](https://nmap.org/book/man.html)
-- [ICANN WHOIS](https://lookup.icann.org)
 
 ---
 
